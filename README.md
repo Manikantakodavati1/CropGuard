@@ -17,7 +17,7 @@ CropGuard is a web application that helps farmers and agriculturalists make info
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone <https://github.com/KesavaRamaSanjeev/CropGuard.git>
    cd CropGuard/app
    ```
 2. (Optional) Create and activate a virtual environment:
